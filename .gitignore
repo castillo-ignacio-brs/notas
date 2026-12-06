@@ -1,2 +1,4 @@
 .obsidian
 **/**.DS_Store
+.obsidian/workspace.json
+.obisidian/workspace-mobile.json
