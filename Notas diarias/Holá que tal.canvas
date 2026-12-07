@@ -1,0 +1,7 @@
+{
+	"nodes":[
+		{"id":"6a595985d953c54e","type":"text","text":"Outo","x":-89,"y":28,"width":250,"height":60},
+		{"id":"a05aeec6859aa908","type":"text","text":"Jaja saludos chavals","x":-133,"y":-147,"width":250,"height":60,"color":"5"}
+	],
+	"edges":[]
+}
