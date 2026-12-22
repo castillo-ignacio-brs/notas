@@ -6,3 +6,8 @@
 | Survey       |            |            |                    |              |                  | Encuesta                                  |
 | understand   | understand | understood |                    |              |                  | Entender                                  |
 | absent       |            |            |                    |              |                  | ausente                                   |
+
+
+as we know -> ya que sabemos
+
+as (puede utilizarse como ya que)

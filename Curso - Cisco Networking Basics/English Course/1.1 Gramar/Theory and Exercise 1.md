@@ -166,4 +166,12 @@ _spanish_
 _Q4_
 Since we are at rish of not delivering the required functionality on time,  ..................
 
-1. the last option it should be chosen as it
+1. the last option it should be chosen as it is the safest
+2. we should choose the last option as it is know the safest choice
+3. we should choose the last option as we know it is the safest choice.
+
+_spanish_
+
+1. la última opción podría ser elegida como la segura.
+2. deberiamos elegir la última opcion por ser sabido que es la opción segura.
+3. deberíamos elegir la última opción ya que sabemos que es la más segura
