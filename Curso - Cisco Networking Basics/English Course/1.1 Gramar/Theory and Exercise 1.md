@@ -122,6 +122,11 @@ _Q1_
 The board ahas asked when we will deliver the supplier evaluation module to the customer, and I said ...................
 
 1. it is hoped to be delivering by the end of March at the latest.
-2. we are hoping to deliver it by theend of March at the latest.
+2. we are hoping to deliver it by the end of March at the latest.
 3. the module is reported to be delivered by the end of March at the latest
 
+_spanish_
+
+1. Eso cree que sera enterado para el finales de Marzo
+2. estamos esperando entregado para el final de Marzo
+3. El modulo es reportad para ser entregado a finales de Marzo
