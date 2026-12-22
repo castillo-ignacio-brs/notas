@@ -29,11 +29,28 @@ _Q1_
 
 1. It has understood
 2. It understands
-3. It is understood
+3. ==🟢It is understood==
 
 _spanish_
 
-1. Se ha entendio
-2. Se entiende
+1. Ha entendido
+2. Entiende
 3. Se entiende
+
+_Correct Answer
+
+==🟢It is understood== that user flows should be presented with more detail to avoid losing customer attention.
+
+
+_Q2_
+
+Single sing-on functionality .............. to be a standar for indetity providers.
+_La funcionalidad de inicio de sesión único ................ se está conviertiendo en un estándar para los provedores de identidad_
+
+1. It is considered
+2. Considered
+3. Is considered
+
+
+
 
