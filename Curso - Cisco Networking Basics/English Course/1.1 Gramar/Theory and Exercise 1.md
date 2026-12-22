@@ -175,3 +175,17 @@ _spanish_
 1. la última opción podría ser elegida como la segura.
 2. deberiamos elegir la última opcion por ser sabido que es la opción segura.
 3. deberíamos elegir la última opción ya que sabemos que es la más segura
+
+_Q5_
+
+In a competitive market ................
+
+1. it is considered to be essential the reliable suppliers.
+2. ==🟢reliable suppliers are considered to be essential.==
+3. reliable suppliers consider them essential.
+
+_spanish_
+
+1. Se considera esencial los proveedores confiables
+2. proveedores confiables son considerados esenciales
+3. proveedores confiables consideran a ellos esenciales
