@@ -1,3 +1,4 @@
+La actividad de esta clase trata de como estructurar las frases que vamos a decir, según si son impersonales, no tienen relación de origen con nosotros, o personales, nosotros somos el emisor original del mensaje
 
 ## The Impersonal Passive Voice structure is used for:
 
@@ -18,4 +19,19 @@ We form it like this:
 **Subject + Passive Verb + to-Infinitive**
 
   “The tests are known to produce false positives.”
+
+
+### 1.1.3 Exercise 1
+Select the correct word or phrase to complete each sentence.
+
+_Q1_
+................. that user flows should be presented with more detail to avoid losing customer attention.
+
+1. It has understood
+2. It understands
+3. It is undestood
+
+_spanish_
+
+1. 
 
