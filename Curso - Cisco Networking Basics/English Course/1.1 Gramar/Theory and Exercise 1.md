@@ -29,9 +29,11 @@ _Q1_
 
 1. It has understood
 2. It understands
-3. It is undestood
+3. It is understood
 
 _spanish_
 
-1. 
+1. Se ha entendio
+2. Se entiende
+3. Se entiende
 
