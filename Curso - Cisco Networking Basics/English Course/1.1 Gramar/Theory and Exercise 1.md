@@ -49,8 +49,37 @@ _La funcionalidad de inicio de sesión único ................ se está conviert
 
 1. It is considered
 2. Considered
-3. Is considered
+3. ==🟢Is considered==
+
+_spanish_
+
+1. Eso es considerado
+2. Considerar
+3. Es considerado
 
 
+_Q3_
 
+It was our goal ............ at the end of the month, but I'd suggest keeping a balance between delivery and meeting customer needs.
 
+1. To release it
+2. Released
+3. To be released
+
+_spanish_
+
+1. Lanzarlo
+2. Lazado
+3. Ser lanzado
+
+_Q4_
+
+The feedback ..................... show that demand for UX improvements has increased.
+
+1. expects to
+2. expected to
+3. is expected to
+
+_spanish_
+
+1. 
