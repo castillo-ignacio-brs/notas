@@ -78,8 +78,38 @@ The feedback ..................... show that demand for UX improvements has incr
 
 1. expects to
 2. expected to
-3. is expected to
+3. ==🟢is expected to==
 
 _spanish_
 
-1. 
+1. espera
+2. esperaba / se espera que
+3. se espera que
+
+_Q5_
+
+The last option ............. the best option, as it lessens the risks.
+
+1. ==🟢is tought to be==
+2. is thought 
+3. thinks that
+
+_Spanish_
+
+1. Es pensanda a ser
+2. Es pensada
+3. Piensa que
+
+
+_Q6_
+
+The team ............. that the feedback results will show more demand for UX improvements.
+
+1. knows
+2. has known
+3. is known
+
+_Spanish_
+
+1. Saber
+2. 
