@@ -105,11 +105,23 @@ _Q6_
 
 The team ............. that the feedback results will show more demand for UX improvements.
 
-1. knows
+1. ==🟢knows==
 2. has known
 3. is known
 
 _Spanish_
 
-1. Saber
-2. 
+1. Sabe
+2. Ha sabido
+3. Es sabido
+
+### 1.1.4 Exercise 2
+
+_Q1_
+
+The board ahas asked when we will deliver the supplier evaluation module to the customer, and I said ...................
+
+1. it is hoped to be delivering by the end of March at the latest.
+2. we are hoping to deliver it by theend of March at the latest.
+3. the module is reported to be delivered by the end of March at the latest
+
