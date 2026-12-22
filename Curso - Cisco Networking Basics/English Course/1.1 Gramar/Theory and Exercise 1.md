@@ -152,6 +152,18 @@ _Q3_
 
 The pandemic has had an impact on our resources, because ....................
 
-1. more than half the team have been absent form work.
-2. it has been over half of the team absend from work
+1. ==🟢more than half the team have been absent from work.==
+2. it has been over half of the team absent from work
 3. it understood that half of theam are absend from work.
+
+_spanish_
+
+1. Más de la mitad del equipo ha estado ausente del trabajo.
+2. Ha habido mas de la mitad del quipo ausente del trabajo
+3. Se entendió que la mitad del equipo están ausentes del trabajo
+
+
+_Q4_
+Since we are at rish of not delivering the required functionality on time,  ..................
+
+1. the last option it should be chosen as it
