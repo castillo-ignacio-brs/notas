@@ -3,6 +3,6 @@
 | :----------- | :--------- | :----------------- | :----------- | :--------------- | :---------------------------------------- |
 | deliver      | to deliver | deliver / delivers | will deliver |                  | Entregar                                  |
 | will         |            |                    |              | will delivered   | Expresa voluntad de algo (será entregado) |
-|              |            |                    |              |                  |                                           |
-|              |            |                    |              |                  |                                           |
+| Survey       |            |                    |              |                  | Encuesta                                  |
+| understand   | unders     |                    |              |                  |                                           |
 |              |            |                    |              |                  |                                           |

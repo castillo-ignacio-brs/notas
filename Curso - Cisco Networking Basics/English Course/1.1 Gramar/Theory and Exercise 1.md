@@ -122,7 +122,7 @@ _Q1_
 The board ahas asked when we will deliver the supplier evaluation module to the customer, and I said ...................
 
 1. it is hoped to be delivering by the end of March at the latest.
-2. we are hoping to deliver it by the end of March at the latest.
+2. ==🟢we are hoping to deliver it by the end of March at the latest.==
 3. the module is reported to be delivered by the end of March at the latest
 
 _spanish_
@@ -130,3 +130,28 @@ _spanish_
 1. Eso cree que sera enterado para el finales de Marzo
 2. estamos esperando entregado para el final de Marzo
 3. El modulo es reportad para ser entregado a finales de Marzo
+
+
+_Q2_
+
+The results of the customer survey shoud be available next week, and .....................
+
+1. ==🟢it is expected that it will show a demand for UX improvements.==
+2. we expect to show demands for UX improvements
+3. it expects that the customer will be demanding improvements in UX improvements
+
+_spanish_
+
+1. Se espera que muestre una demanda por las mejoras del UX
+2. esperamos mostrar cierta demanda para las mejoras del UX
+3. Es esperado que el cliente estará demandando mejoras en las mejoras del UX
+
+
+
+_Q3_
+
+The pandemic has had an impact on our resources, because ....................
+
+1. more than half the team have been absent form work.
+2. it has been over half of the team absend from work
+3. it understood that half of theam are absend from work.
