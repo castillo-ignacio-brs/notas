@@ -17,9 +17,11 @@
 | conceal          | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                     |
 | disire           | disiring   |            |                    |              |                  | deseo                                                            |
 | encourage        |            |            |                    |              |                  | dar valor a alguien a hacer algo, motivar, brindar soporte       |
+| stating          |            |            |                    |              |                  | declarar, afirmar o indicar                                      |
+| detractors       |            |            |                    |              |                  | detractores                                                      |
 
 
 as we know -> ya que sabemos
 
 as (puede utilizarse como ya que)
-
+experience
