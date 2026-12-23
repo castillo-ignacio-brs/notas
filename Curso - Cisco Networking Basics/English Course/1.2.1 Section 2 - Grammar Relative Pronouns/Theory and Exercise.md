@@ -50,4 +50,20 @@ Problems occur .......... we ignore demands for improvements in UX experience.
 
 _Q4_
 
-This is life
+This is Ife, ................ whose team is renegotiationg the deal with the client.  
+
+1. ==🟢whose==
+2. what
+3. who
+
+_Q5_
+
+THat is ............. I am inivitng you to the feedback session.
+
+1. ==🟢why==
+2. what
+3. who
+
+_Q6_
+
+That is ........... I was hoping to discus
