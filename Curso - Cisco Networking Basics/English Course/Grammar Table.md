@@ -13,6 +13,7 @@
 | renegotiation    |            |            |                    |              |                  | renecociar                                                       |
 | Assessment stage |            |            |                    |              |                  | fase de evaluación                                               |
 | regard           | regarding  |            |                    |              |                  |                                                                  |
+| whom             |            |            |                    |              |                  | a quien, quien, quienes                                          |
 
 
 as we know -> ya que sabemos

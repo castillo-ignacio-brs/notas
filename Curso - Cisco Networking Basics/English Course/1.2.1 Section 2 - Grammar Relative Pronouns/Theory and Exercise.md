@@ -111,4 +111,18 @@ _Q5_
 
 How many people are giving us feedback regarding this issue?
 
-1. The nubmer o
+1. ==🟢The number of feedback that we received is good==
+2. The number of people which have given feedback is quite small. ==🔴El pronombre relativo **which** se usa para cosas, no para personas (_people_); aquí correspondería **who** o **that**.==
+3. The number of clients what commeted on it has increased.
+4. The number of customers who mentioned it has decresead.
+
+_Q6_
+
+**Person A:** Have you seen the results of the customer survey?
+
+**Person B:**
+
+1. Is that the one which was send out last month?
+2. Is which one the one who was send out last month?
+3. Is that the one whom send out last moth?
+4. Is which one was send out last month?
