@@ -33,6 +33,21 @@ _Q2_
 
 The feedback from the survey ........ we carried out last moght has been very positive.
 
-1. which
+1. ==🟢which==
 2. what 
 3. who
+
+solamente utilizamos "what" cuando hay un antecendente explícito, I liked what we did
+which sirve para referirse a cosas o conceptos
+
+_Question 3_
+
+Problems occur .......... we ignore demands for improvements in UX experience.
+
+1. ==🟢when==
+2. what
+3. how
+
+_Q4_
+
+This is life

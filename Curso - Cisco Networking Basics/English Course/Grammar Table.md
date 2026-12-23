@@ -9,7 +9,7 @@
 | whose        |            |            |                    |              |                  | cuyo                                                             |
 | carried      |            |            |                    |              |                  | transportado / llevar () llevar a cabo o cargar algo fisicamente |
 | which        |            |            |                    |              |                  | cual                                                             |
-| whose        |            |            |                    |              |                  |                                                                  |
+| whose        |            |            |                    |              |                  | posesion                                                         |
 
 
 as we know -> ya que sabemos
