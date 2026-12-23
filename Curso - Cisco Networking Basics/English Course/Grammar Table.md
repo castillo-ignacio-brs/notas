@@ -1,13 +1,18 @@
 
-| English Word | Infinitive | Past       | Present            | Future       | Example Sentence | Significado en Español                    |
-| :----------- | :--------- | :--------- | :----------------- | :----------- | :--------------- | :---------------------------------------- |
-| deliver      | to deliver |            | deliver / delivers | will deliver |                  | Entregar                                  |
-| will         |            |            |                    |              | will delivered   | Expresa voluntad de algo (será entregado) |
-| Survey       |            |            |                    |              |                  | Encuesta                                  |
-| understand   | understand | understood |                    |              |                  | Entender                                  |
-| absent       |            |            |                    |              |                  | ausente                                   |
+| English Word | Infinitive | Past       | Present            | Future       | Example Sentence | Significado en Español                                           |
+| :----------- | :--------- | :--------- | :----------------- | :----------- | :--------------- | :--------------------------------------------------------------- |
+| deliver      | to deliver |            | deliver / delivers | will deliver |                  | Entregar                                                         |
+| will         |            |            |                    |              | will delivered   | Expresa voluntad de algo (será entregado)                        |
+| Survey       |            |            |                    |              |                  | Encuesta                                                         |
+| understand   | understand | understood |                    |              |                  | Entender                                                         |
+| absent       |            |            |                    |              |                  | ausente                                                          |
+| whose        |            |            |                    |              |                  | cuyo                                                             |
+| carried      |            |            |                    |              |                  | transportado / llevar () llevar a cabo o cargar algo fisicamente |
+| which        |            |            |                    |              |                  | cual                                                             |
+| whose        |            |            |                    |              |                  |                                                                  |
 
 
 as we know -> ya que sabemos
 
 as (puede utilizarse como ya que)
+
