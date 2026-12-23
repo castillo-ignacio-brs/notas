@@ -122,7 +122,8 @@ _Q6_
 
 **Person B:**
 
-1. Is that the one which was send out last month?
+1. ==🟢Is that the one which was send out last month?==
 2. Is which one the one who was send out last month?
 3. Is that the one whom send out last moth?
 4. Is which one was send out last month?
+![[Pasted image 20261223180214.png]]

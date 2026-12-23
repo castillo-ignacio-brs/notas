@@ -14,6 +14,7 @@
 | Assessment stage |            |            |                    |              |                  | fase de evaluación                                               |
 | regard           | regarding  |            |                    |              |                  |                                                                  |
 | whom             |            |            |                    |              |                  | a quien, quien, quienes                                          |
+| conceal          | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                     |
 
 
 as we know -> ya que sabemos
