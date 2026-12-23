@@ -66,4 +66,19 @@ THat is ............. I am inivitng you to the feedback session.
 
 _Q6_
 
-That is ........... I was hoping to discus
+That is ........... I was hoping to discuss with you.
+
+1. ==🟢what==
+2. why
+3. who
+
+## 1.2.4 Exercise 2
+
+**Person A:** Could you help me understand how it’s going to work after the product launch?
+
+**Person B:**
+
+1. The documentation who is in your email will tell you everything.
+2. You can read more in the report, how I mentioned to you.
+3. It would be best if you could go through the documentation which I sent you last week.
+4. Nothing, why you’re not aware of what will be happening.
