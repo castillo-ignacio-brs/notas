@@ -12,6 +12,7 @@
 | whose            |            |            |                    |              |                  | posesion                                                         |
 | renegotiation    |            |            |                    |              |                  | renecociar                                                       |
 | Assessment stage |            |            |                    |              |                  | fase de evaluación                                               |
+| regard           | regarding  |            |                    |              |                  |                                                                  |
 
 
 as we know -> ya que sabemos
