@@ -91,4 +91,15 @@ _Q2_
 1. That's not how the team that implemented it did it.
 2. Why it didn't work is how we expected it to be.
 3. The configuration, what your team did, is what we need. ==🔴En inglés no se usa **what** entre comas después de un sustantivo ya nombrado (_The configuration_) para dar información extra; lo correcto sería usar **which** (_The configuration,_ **_which_** _your team did..._).==
-4. Please tell the team who implemented it that they’ve got our initial approval.
+4. ==🟢Please tell the team who implemented it that they’ve got our initial approval.==
+
+_Q3_
+
+**Person A:** Now the entry page has only three simple dashboards, nothing fancy.
+
+**Person B:**
+
+1. That is why we don’t need!
+2. That’s exactly what the customers need.
+3. Who can say - it’s terrible.
+4. That’s okay. It is which I would expect it.
