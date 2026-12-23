@@ -78,7 +78,17 @@ That is ........... I was hoping to discuss with you.
 
 **Person B:**
 
-1. The documentation who is in your email will tell you everything.
-2. You can read more in the report, how I mentioned to you.
+1. The documentation who is in your email will tell you everything. (who mal usado)
+2. You can read more in the report, how I mentioned to you. (no se utiliza how para referirse a algo, se usa as I mentioned to you)
 3. It would be best if you could go through the documentation which I sent you last week.
-4. Nothing, why you’re not aware of what will be happening.
+4. Nothing, why you’re not aware of what will be happening. (No formal)
+
+_Q2_
+
+**Person A:** What is your feedback on the product configuration?
+
+**Person B:**
+1. That's not how the team that implemented it did it.
+2. Why it didn't work is how we expected it to be.
+3. The configuration, what your team did, is what we need. ==🔴En inglés no se usa **what** entre comas después de un sustantivo ya nombrado (_The configuration_) para dar información extra; lo correcto sería usar **which** (_The configuration,_ **_which_** _your team did..._).==
+4. Please tell the team who implemented it that they’ve got our initial approval.
