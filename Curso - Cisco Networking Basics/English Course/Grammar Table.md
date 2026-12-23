@@ -15,6 +15,8 @@
 | regard           | regarding  |            |                    |              |                  |                                                                  |
 | whom             |            |            |                    |              |                  | a quien, quien, quienes                                          |
 | conceal          | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                     |
+| disire           | disiring   |            |                    |              |                  | deseo                                                            |
+| encourage        |            |            |                    |              |                  | dar valor a alguien a hacer algo, motivar, brindar soporte       |
 
 
 as we know -> ya que sabemos
