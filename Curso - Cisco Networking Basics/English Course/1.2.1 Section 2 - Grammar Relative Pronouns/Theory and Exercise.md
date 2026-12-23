@@ -100,6 +100,6 @@ _Q3_
 **Person B:**
 
 1. That is why we don’t need!
-2. That’s exactly what the customers need.
+2. ==🟢That’s exactly what the customers need.==
 3. Who can say - it’s terrible.
-4. That’s okay. It is which I would expect it.
+4. That’s okay. It is which I would expect it. ==🔴no se usa **which** sin un sustantivo previo (correspondería **what**: _"It is_ **_what_** _I would expect"_), y el segundo _"it"_ al final sobra por completo.==
