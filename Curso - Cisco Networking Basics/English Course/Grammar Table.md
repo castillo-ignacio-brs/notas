@@ -27,10 +27,13 @@
 | be               |            | were       |                    |              |                  |                                                                  |
 | tails            |            |            |                    |              |                  | cola / rabo                                                      |
 | seem             |            | seemed     |                    |              |                  | parecer                                                          |
-| [[appear]]       | appeared   |            |                    |              |                  | apareció                                                         |
+| appear           | appeared   |            |                    |              |                  | apareció                                                         |
+| secondsments     |            |            |                    |              |                  | comisiones de servicio                                           |
 
 
 as we know -> ya que sabemos
 
 as (puede utilizarse como ya que)
 experience
+
+Repasar diferencia entre been and were
