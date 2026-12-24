@@ -27,7 +27,7 @@
 | be               |            | were       |                    |              |                  |                                                                  |
 | tails            |            |            |                    |              |                  | cola / rabo                                                      |
 | seem             |            | seemed     |                    |              |                  | parecer                                                          |
-| appeared         | a          |            |                    |              |                  | apareció                                                         |
+| [[appear]]       | appeared   |            |                    |              |                  | apareció                                                         |
 
 
 as we know -> ya que sabemos
