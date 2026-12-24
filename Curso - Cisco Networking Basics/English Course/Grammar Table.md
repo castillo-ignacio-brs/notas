@@ -24,7 +24,8 @@
 | as though        |            |            |                    |              |                  | como si                                                          |
 | as if            |            |            |                    |              |                  | como si                                                          |
 | perhaps          |            |            |                    |              |                  | acaso / quizás                                                   |
-|                  |            |            |                    |              |                  |                                                                  |
+| be               |            | were       |                    |              |                  |                                                                  |
+| tails            |            |            |                    |              |                  | cola / rabo                                                      |
 
 
 as we know -> ya que sabemos
