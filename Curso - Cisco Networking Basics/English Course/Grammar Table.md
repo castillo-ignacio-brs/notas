@@ -26,6 +26,8 @@
 | perhaps          |            |            |                    |              |                  | acaso / quizás                                                   |
 | be               |            | were       |                    |              |                  |                                                                  |
 | tails            |            |            |                    |              |                  | cola / rabo                                                      |
+| seem             |            | seemed     |                    |              |                  | parecer                                                          |
+| appeared         | a          |            |                    |              |                  | apareció                                                         |
 
 
 as we know -> ya que sabemos
