@@ -21,6 +21,10 @@
 | detractors       |            |            |                    |              |                  | detractores                                                      |
 | therefore        |            |            |                    |              |                  | por lo tanto                                                     |
 | since            |            |            |                    |              |                  | desde                                                            |
+| as though        |            |            |                    |              |                  | como si                                                          |
+| as if            |            |            |                    |              |                  | como si                                                          |
+| perhaps          |            |            |                    |              |                  | acaso / quizás                                                   |
+|                  |            |            |                    |              |                  |                                                                  |
 
 
 as we know -> ya que sabemos
