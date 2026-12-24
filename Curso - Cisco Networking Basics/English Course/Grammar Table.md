@@ -19,6 +19,8 @@
 | encourage        |            |            |                    |              |                  | dar valor a alguien a hacer algo, motivar, brindar soporte       |
 | stating          |            |            |                    |              |                  | declarar, afirmar o indicar                                      |
 | detractors       |            |            |                    |              |                  | detractores                                                      |
+| therefore        |            |            |                    |              |                  | por lo tanto                                                     |
+| since            |            |            |                    |              |                  | desde                                                            |
 
 
 as we know -> ya que sabemos
