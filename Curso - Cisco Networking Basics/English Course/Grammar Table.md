@@ -32,8 +32,9 @@
 | second                    |            |            |                    |              |                  |                                                                      |
 | onboarding                |            |            |                    |              |                  | The process of orienting and training a new employee.                |
 | intended                  |            |            |                    |              |                  | destinado                                                            |
-| due                       |            |            |                    |              |                  | pendiente                                                            |
-| renewing                  |            |            |                    |              |                  | renovar                                                              |
+| due / due to              |            |            |                    |              |                  | pendiente/ debido a                                                  |
+| ==🟠renewing==            |            |            |                    |              |                  | renovar                                                              |
+| sewing                    |            |            |                    |              |                  | de coser                                                             |
 
 
 as we know -> ya que sabemos
