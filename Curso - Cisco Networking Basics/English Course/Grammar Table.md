@@ -35,6 +35,7 @@
 | due / due to              |            |            |                    |              |                  | pendiente/ debido a                                                  |
 | ==🟠renewing==            |            |            |                    |              |                  | renovar                                                              |
 | sewing                    |            |            |                    |              |                  | de coser                                                             |
+| deadline                  |            |            |                    |              |                  | fechalimite                                                          |
 
 
 as we know -> ya que sabemos
