@@ -33,6 +33,7 @@
 | onboarding                |            |            |                    |              |                  | The process of orienting and training a new employee.                |
 | intended                  |            |            |                    |              |                  | destinado                                                            |
 | due                       |            |            |                    |              |                  | pendiente                                                            |
+| renewing                  |            |            |                    |              |                  | renovar                                                              |
 
 
 as we know -> ya que sabemos
