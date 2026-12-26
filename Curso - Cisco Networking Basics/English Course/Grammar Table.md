@@ -31,6 +31,8 @@
 | secondsments / secondment |            |            |                    |              |                  | comisiones de servicio / asignacion a otro equpo de mantera temporal |
 | second                    |            |            |                    |              |                  |                                                                      |
 | onboarding                |            |            |                    |              |                  | The process of orienting and training a new employee.                |
+| intended                  |            |            |                    |              |                  | destinado                                                            |
+| due                       |            |            |                    |              |                  | pendiente                                                            |
 
 
 as we know -> ya que sabemos
