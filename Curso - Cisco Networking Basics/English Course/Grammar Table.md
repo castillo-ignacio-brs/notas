@@ -1,34 +1,36 @@
 
-| English Word     | Infinitive | Past       | Present            | Future       | Example Sentence | Significado en Español                                           |
-| :--------------- | :--------- | :--------- | :----------------- | :----------- | :--------------- | :--------------------------------------------------------------- |
-| deliver          | to deliver |            | deliver / delivers | will deliver |                  | Entregar                                                         |
-| will             |            | would      |                    |              | will delivered   | Expresa voluntad de algo (será entregado)                        |
-| Survey           |            |            |                    |              |                  | Encuesta                                                         |
-| understand       | understand | understood |                    |              |                  | Entender                                                         |
-| absent           |            |            |                    |              |                  | ausente                                                          |
-| whose            |            |            |                    |              |                  | cuyo                                                             |
-| carried          |            |            |                    |              |                  | transportado / llevar () llevar a cabo o cargar algo fisicamente |
-| which            |            |            |                    |              |                  | cual                                                             |
-| whose            |            |            |                    |              |                  | posesion                                                         |
-| renegotiation    |            |            |                    |              |                  | renecociar                                                       |
-| Assessment stage |            |            |                    |              |                  | fase de evaluación                                               |
-| regard           | regarding  |            |                    |              |                  |                                                                  |
-| whom             |            |            |                    |              |                  | a quien, quien, quienes                                          |
-| conceal          | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                     |
-| disire           | disiring   |            |                    |              |                  | deseo                                                            |
-| encourage        |            |            |                    |              |                  | dar valor a alguien a hacer algo, motivar, brindar soporte       |
-| stating          |            |            |                    |              |                  | declarar, afirmar o indicar                                      |
-| detractors       |            |            |                    |              |                  | detractores                                                      |
-| therefore        |            |            |                    |              |                  | por lo tanto                                                     |
-| since            |            |            |                    |              |                  | desde                                                            |
-| as though        |            |            |                    |              |                  | como si                                                          |
-| as if            |            |            |                    |              |                  | como si                                                          |
-| perhaps          |            |            |                    |              |                  | acaso / quizás                                                   |
-| be               |            | were       |                    |              |                  |                                                                  |
-| tails            |            |            |                    |              |                  | cola / rabo                                                      |
-| seem             |            | seemed     |                    |              |                  | parecer                                                          |
-| appear           | appeared   |            |                    |              |                  | apareció                                                         |
-| secondsments     |            |            |                    |              |                  | comisiones de servicio                                           |
+| English Word              | Infinitive | Past       | Present            | Future       | Example Sentence | Significado en Español                                               |
+| :------------------------ | :--------- | :--------- | :----------------- | :----------- | :--------------- | :------------------------------------------------------------------- |
+| deliver                   | to deliver |            | deliver / delivers | will deliver |                  | Entregar                                                             |
+| will                      |            | would      |                    |              | will delivered   | Expresa voluntad de algo (será entregado)                            |
+| Survey                    |            |            |                    |              |                  | Encuesta                                                             |
+| understand                | understand | understood |                    |              |                  | Entender                                                             |
+| absent                    |            |            |                    |              |                  | ausente                                                              |
+| whose                     |            |            |                    |              |                  | cuyo                                                                 |
+| carried                   |            |            |                    |              |                  | transportado / llevar () llevar a cabo o cargar algo fisicamente     |
+| which                     |            |            |                    |              |                  | cual                                                                 |
+| whose                     |            |            |                    |              |                  | posesion                                                             |
+| renegotiation             |            |            |                    |              |                  | renecociar                                                           |
+| Assessment stage          |            |            |                    |              |                  | fase de evaluación                                                   |
+| regard                    | regarding  |            |                    |              |                  |                                                                      |
+| whom                      |            |            |                    |              |                  | a quien, quien, quienes                                              |
+| conceal                   | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                         |
+| disire                    | disiring   |            |                    |              |                  | deseo                                                                |
+| encourage                 |            |            |                    |              |                  | dar valor a alguien a hacer algo, motivar, brindar soporte           |
+| stating                   |            |            |                    |              |                  | declarar, afirmar o indicar                                          |
+| detractors                |            |            |                    |              |                  | detractores                                                          |
+| therefore                 |            |            |                    |              |                  | por lo tanto                                                         |
+| since                     |            |            |                    |              |                  | desde                                                                |
+| as though                 |            |            |                    |              |                  | como si                                                              |
+| as if                     |            |            |                    |              |                  | como si                                                              |
+| perhaps                   |            |            |                    |              |                  | acaso / quizás                                                       |
+| be                        |            | were       |                    |              |                  |                                                                      |
+| tails                     |            |            |                    |              |                  | cola / rabo                                                          |
+| seem                      |            | seemed     |                    |              |                  | parecer                                                              |
+| appear                    | appeared   |            |                    |              |                  | apareció                                                             |
+| secondsments / secondment |            |            |                    |              |                  | comisiones de servicio / asignacion a otro equpo de mantera temporal |
+| second                    |            |            |                    |              |                  |                                                                      |
+| onboarding                |            |            |                    |              |                  | The process of orienting and training a new employee.                |
 
 
 as we know -> ya que sabemos
