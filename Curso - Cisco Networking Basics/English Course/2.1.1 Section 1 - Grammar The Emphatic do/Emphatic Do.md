@@ -25,4 +25,15 @@ Pense que el correcto era simplemente told, puesto que tell es el verbo que se u
 
 _Q2_
 
-But I ......... ...ass
+But I ................ it in my previous email. Don't you remember?
+
+1. do mention
+2. mentioned.
+3. does mention
+4. ==🟢did mention==
+
+
+_Q3_
+
+I .................. just after you'd have 
+

@@ -39,6 +39,7 @@
 | further                   |            |            |                    |              |                  | además, adicional, má lejos, complementario, superior                |
 | perhaps                   |            |            |                    |              |                  | tal vez, quizás, acaso                                               |
 | tell                      | tell       |            |                    |              |                  |                                                                      |
+| have                      | to have    | had        | will have          |              |                  |                                                                      |
 
 
 as we know -> ya que sabemos
