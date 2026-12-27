@@ -38,6 +38,7 @@
 | deadline                  |            |            |                    |              |                  | fechalimite                                                          |
 | further                   |            |            |                    |              |                  | además, adicional, má lejos, complementario, superior                |
 | perhaps                   |            |            |                    |              |                  | tal vez, quizás, acaso                                               |
+| tell                      | tell       |            |                    |              |                  |                                                                      |
 
 
 as we know -> ya que sabemos
@@ -49,4 +50,4 @@ experience
 
 Repasar diferencia entre been and were
 
-![[Pasted image 20261227111829.png]]
+![[Pasted image 20261227111829.png]]![[Pasted image 20261227114018.png]]
