@@ -52,5 +52,16 @@ She ................ what she's talking about. I'm sure she can help yhou.
 1. knows
 2. do know
 3. did know
-4. does know
+4. ==🟢does know==
 
+![[Pasted image 20261227121042.png]]
+
+
+_Q5_
+
+This is more serious than you realize. I ................. I should report it to the security team.
+
+1. think
+2. does think
+3. did think
+4. ==
