@@ -8,3 +8,21 @@ _We ==🟢do== need to address these firewall issues ASAP. (==🟢De verdad== ne
 _I ==🟢did== follow the protocol, as you instructed (Yo segui el procotol, como me lo indicaste)
 
 
+
+_Q1_
+
+Well, I .......... you many times that this would happen. The network is not secure.
+
+1. ==🟢did tell==
+2. do tell
+3. told
+4. does tell
+
+Pense que el correcto era simplemente told, puesto que tell es el verbo que se usa en el presente, pero el verbo no define el tiempo de la oracion, lo hace el verbo auxiliar
+
+![[Pasted image 20261227115131.png]]
+
+
+_Q2_
+
+But I ......... ...ass
