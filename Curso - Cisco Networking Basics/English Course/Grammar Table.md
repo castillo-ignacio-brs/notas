@@ -44,3 +44,5 @@ as (puede utilizarse como ya que)
 experience
 
 Repasar diferencia entre been and were
+
+![[Pasted image 20261227111829.png]]
