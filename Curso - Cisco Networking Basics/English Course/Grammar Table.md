@@ -36,7 +36,8 @@
 | ==🟠renewing==            |            |            |                    |              |                  | renovar                                                              |
 | sewing                    |            |            |                    |              |                  | de coser                                                             |
 | deadline                  |            |            |                    |              |                  | fechalimite                                                          |
-|                           |            |            |                    |              |                  |                                                                      |
+| further                   |            |            |                    |              |                  | además, adicional, má lejos, complementario, superior                |
+| perhaps                   |            |            |                    |              |                  | tal vez, quizás, acaso                                               |
 
 
 as we know -> ya que sabemos

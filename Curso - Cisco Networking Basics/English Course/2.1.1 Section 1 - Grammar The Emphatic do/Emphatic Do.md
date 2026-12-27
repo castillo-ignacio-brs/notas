@@ -3,6 +3,8 @@ Empathic Do means, we can use "do", "does" or "did" to add weight in our sentenc
 
 For example
 
-_We do need to address these firewall issues ASAP. (De verdad necesitamos abordar estos problemas del firewall lo antes posible)
+_We ==🟢do== need to address these firewall issues ASAP. (==🟢De verdad== necesitamos abordar estos problemas del firewall lo antes posible)
 
-_I did follow the protocol, as you instructed (_
+_I ==🟢did== follow the protocol, as you instructed (Yo segui el procotol, como me lo indicaste)
+
+
