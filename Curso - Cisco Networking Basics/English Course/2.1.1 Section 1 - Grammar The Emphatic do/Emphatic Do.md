@@ -34,12 +34,23 @@ But I ................ it in my previous email. Don't you remember?
 
 
 _Q3_
+				 you have
+I .................. just after you'd have finished, so maybe there is nothign we can do now
 
-I .................. just after you'd have finished
-				
 1. noticed
 2. did notice
 3. does notice
 4. do notice
 
-I chosee (2) porque 
+Elegí el 2, si bien esta bien, en la oración no hay nada que enfatizar puesto que la persona acepta un error suyo, y la enfazitación, se usa cuando se da una afirmacion negacion duda o pregunta
+
+
+_Q4_
+
+She ................ what she's talking about. I'm sure she can help yhou.
+
+1. knows
+2. do know
+3. did know
+4. does know
+
