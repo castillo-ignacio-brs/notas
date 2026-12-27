@@ -64,4 +64,16 @@ This is more serious than you realize. I ................. I should report it to
 1. think
 2. does think
 3. did think
-4. ==
+4. ==🟢do think==
+
+
+_Q6_
+
+She ............. the guidelines for this trainnig procedure.
+
+1. do write
+2. ==🟢wrote==
+3. did write
+4. does write
+
+Al parecer no había que hacer enfasís en esto tampoco
