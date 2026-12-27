@@ -35,5 +35,11 @@ But I ................ it in my previous email. Don't you remember?
 
 _Q3_
 
-I .................. just after you'd have 
+I .................. just after you'd have finished
+				
+1. noticed
+2. did notice
+3. does notice
+4. do notice
 
+I chosee (2) porque 
