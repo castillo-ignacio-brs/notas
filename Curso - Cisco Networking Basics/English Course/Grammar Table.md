@@ -36,9 +36,12 @@
 | ==🟠renewing==            |            |            |                    |              |                  | renovar                                                              |
 | sewing                    |            |            |                    |              |                  | de coser                                                             |
 | deadline                  |            |            |                    |              |                  | fechalimite                                                          |
+|                           |            |            |                    |              |                  |                                                                      |
 
 
 as we know -> ya que sabemos
+
+ASAP -> As Soon As Possible
 
 as (puede utilizarse como ya que)
 experience

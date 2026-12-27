@@ -1,2 +1,8 @@
 
-Empathic do, it's used when we want to add emphasis to affirme setence,
+Empathic Do means, we can use "do", "does" or "did" to add weight in our sentence
+
+For example
+
+_We do need to address these firewall issues ASAP. (De verdad necesitamos abordar estos problemas del firewall lo antes posible)
+
+_I did follow the protocol, as you instructed (_
