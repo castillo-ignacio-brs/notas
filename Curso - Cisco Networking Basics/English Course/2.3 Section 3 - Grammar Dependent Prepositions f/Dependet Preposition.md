@@ -10,4 +10,12 @@ Cuando prestamos atención a una persona o un sonido en especifico estamos escuc
 
 **Listen TO**
 
-![[]]
+![[dependent_preposition2.excalidraw]]
+
+
+## Exercise
+
+The strength of the firewall has been vital since the recent increase in cyber attacks.
+
+1. in 
+2. of
