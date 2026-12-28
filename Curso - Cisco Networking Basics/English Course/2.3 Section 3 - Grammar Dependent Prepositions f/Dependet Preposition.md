@@ -1,8 +1,11 @@
 
+
+
 Las preposiciones depentientes son conectores que siempre van después de ciertos sustantivos, adjetivos o verbos
 
 Se dice que son preposiciones dependientes porque dependen de la palabra que esta atrás de ellos
 
+> [!IMPOR]
 ![[dependent_presposition.excalidraw]]
 
 
