@@ -5,7 +5,9 @@ Las preposiciones depentientes son conectores que siempre van después de cierto
 
 Se dice que son preposiciones dependientes porque dependen de la palabra que esta atrás de ellos
 
-> [!IMPOR]
+> [!Importante]
+> la preposicion dependiente forma pareja con el verbo o adjetivo mientras que la preposicion normal une 2 sustantivos
+
 ![[dependent_presposition.excalidraw]]
 
 
