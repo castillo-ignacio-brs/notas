@@ -44,6 +44,8 @@
 | guidelines                |            |            |                    |              |                  | pautas                                                               |
 | nouns                     |            |            |                    |              |                  | sustantivos                                                          |
 | relyu                     |            |            |                    |              |                  | confiar / depende                                                    |
+| acknowledged              |            |            |                    |              |                  | reconocido                                                           |
+| knowledged                |            |            |                    |              |                  | conomiento                                                           |
 
 
 as we know -> ya que sabemos
