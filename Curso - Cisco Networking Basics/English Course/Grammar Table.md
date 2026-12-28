@@ -43,6 +43,7 @@
 | procedure                 |            |            |                    |              |                  | Procedimiento                                                        |
 | guidelines                |            |            |                    |              |                  | pautas                                                               |
 | nouns                     |            |            |                    |              |                  | sustantivos                                                          |
+| relyu                     |            |            |                    |              |                  | confiar / depende                                                    |
 
 
 as we know -> ya que sabemos
