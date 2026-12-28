@@ -7,6 +7,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 > A preposition is ==a word (or short phrase) that links a noun, pronoun, or noun phrase to the rest of a sentence==—most often to show **time, place, direction, or connection**. [[1](https://www.bbc.co.uk/bitesize/articles/zw38srd), [2](https://academicanswers.waldenu.edu/faq/73187), [3](https://www.youtube.com/watch?v=gazcCqJl84E), [4](https://www.uvic.ca/learningandteaching/cac/assets/docs/Prepositions%20Final.pdf)]
 > 
 
+## Prepositions
 ## **1. Preposiciones de lugar y posición**
 
 |Preposición|Significado|Ejemplo corto|
@@ -188,3 +189,83 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 | In exchange for    | A cambio de           | In exchange for money.      |
 | By way of          | Por medio de          | By way of example.          |
 | For the sake of    | Por el bien de        | For the sake of peace.      |
+
+
+## Dependent Preposition
+
+### **1. Después de verbos (Verb + Preposition)**
+
+|Expresión|Significado|Ejemplo corto|
+|---|---|---|
+|Listen to|Escuchar|Listen to music.|
+|Depend on|Depender de|Depend on you.|
+|Wait for|Esperar a|Wait for me.|
+|Look at|Mirar|Look at me.|
+|Look for|Buscar|Look for my keys.|
+|Look after|Cuidar|Look after the baby.|
+|Believe in|Creer en|Believe in yourself.|
+|Think about|Pensar en|Think about it.|
+|Think of|Pensar en|Think of an idea.|
+|Agree with|Estar de acuerdo con|Agree with you.|
+|Apologize for|Disculparse por|Apologize for that.|
+|Apply for|Solicitar|Apply for a job.|
+|Ask for|Pedir|Ask for help.|
+|Belong to|Pertenecer a|Belong to me.|
+|Care about|Importarle algo|Care about you.|
+|Complain about|Quejarse de|Complain about the food.|
+|Concentrate on|Concentrarse en|Concentrate on work.|
+|Deal with|Lidiar con|Deal with problems.|
+|Focus on|Centrarse en|Focus on English.|
+|Laugh at|Reírse de|Laugh at him.|
+|Pay for|Pagar por|Pay for dinner.|
+|Prepare for|Prepararse para|Prepare for the exam.|
+|Suffer from|Sufrir de|Suffer from stress.|
+|Talk about|Hablar sobre|Talk about school.|
+|Talk to|Hablar con|Talk to me.|
+|Talk with|Hablar con|Talk with her.|
+|Worry about|Preocuparse por|Worry about it.|
+
+### **2. Después de adjetivos (Adjective + Preposition)**
+
+|Expresión|Significado|Ejemplo corto|
+|---|---|---|
+|Afraid of|Tener miedo de|Afraid of dogs.|
+|Interested in|Interesado en|Interested in music.|
+|Good at|Bueno en|Good at English.|
+|Bad at|Malo en|Bad at math.|
+|Famous for|Famoso por|Famous for music.|
+|Different from|Diferente de|Different from mine.|
+|Similar to|Similar a|Similar to yours.|
+|Proud of|Orgulloso de|Proud of you.|
+|Responsible for|Responsable de|Responsible for this.|
+|Worried about|Preocupado por|Worried about exams.|
+|Tired of|Cansado de|Tired of waiting.|
+|Excited about|Emocionado por|Excited about the trip.|
+|Good for|Bueno para|Good for health.|
+|Bad for|Malo para|Bad for you.|
+|Married to|Casado con|Married to her.|
+|Angry with|Enojado con|Angry with me.|
+|Angry about|Enojado por|Angry about the result.|
+|Full of|Lleno de|Full of water.|
+|Capable of|Capaz de|Capable of winning.|
+|Similar to|Parecido a|Similar to mine.|
+
+### **3. Después de sustantivos (Noun + Preposition)**
+
+|Expresión|Significado|Ejemplo corto|
+|---|---|---|
+|Reason for|Razón de / para|Reason for leaving.|
+|Solution to|Solución a|Solution to the problem.|
+|Answer to|Respuesta a|Answer to the question.|
+|Interest in|Interés en|Interest in science.|
+|Need for|Necesidad de|Need for help.|
+|Relationship with|Relación con|Relationship with him.|
+|Difference between|Diferencia entre|Difference between them.|
+|Advantage of|Ventaja de|Advantage of learning.|
+|Disadvantage of|Desventaja de|Disadvantage of working.|
+|Increase in|Aumento de|Increase in prices.|
+|Decrease in|Disminución de|Decrease in sales.|
+|Invitation to|Invitación a|Invitation to the party.|
+|Experience in|Experiencia en|Experience in programming.|
+|Demand for|Demanda de|Demand for products.|
+|Access to|Acceso a|Access to information.|
