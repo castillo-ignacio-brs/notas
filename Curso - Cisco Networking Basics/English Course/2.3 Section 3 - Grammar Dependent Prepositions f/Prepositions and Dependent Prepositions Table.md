@@ -8,7 +8,8 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 > 
 
 ## Prepositions
-## **1. Preposiciones de lugar y posición**
+
+### **1. Preposiciones de lugar y posición**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -39,7 +40,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |Beyond|Más allá de|Beyond the mountains.|
 |Throughout|Por todo|Throughout the house.|
 
-## **2. Preposiciones de tiempo**
+### **2. Preposiciones de tiempo**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -63,7 +64,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |Over|Durante|Over the weekend.|
 |Beyond|Más allá de|Beyond that date.|
 
-## **3. Preposiciones de movimiento y dirección**
+### **3. Preposiciones de movimiento y dirección**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -87,7 +88,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |Off|Fuera de / alejándose de|Get off the bus.|
 |Via|Vía / pasando por|Travel via London.|
 
-## **4. Preposiciones de causa, motivo, finalidad y relación**
+### **4. Preposiciones de causa, motivo, finalidad y relación**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -116,7 +117,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |According to|Según|According to the news.|
 |In addition to|Además de|In addition to English.|
 
-## **5. Preposiciones de compañía, instrumento y medio**
+### **5. Preposiciones de compañía, instrumento y medio**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -128,7 +129,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |Using|Utilizando|Using a computer.|
 |Per|Por / cada|Per person.|
 
-## **6. Otras preposiciones importantes**
+###  **6. Otras preposiciones importantes**
 
 |Preposición|Significado|Ejemplo corto|
 |---|---|---|
@@ -153,7 +154,7 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 |Save|Excepto (formal)|Save one mistake.|
 |Worth|Que vale / digno de|Worth the effort.|
 
-## **7. Preposiciones compuestas y expresiones preposicionales**
+### **7. Preposiciones compuestas y expresiones preposicionales**
 
 | Expresión          | Significado           | Ejemplo corto               |
 | ------------------ | --------------------- | --------------------------- |
@@ -195,35 +196,35 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 
 ### **1. Después de verbos (Verb + Preposition)**
 
-|Expresión|Significado|Ejemplo corto|
-|---|---|---|
-|Listen to|Escuchar|Listen to music.|
-|Depend on|Depender de|Depend on you.|
-|Wait for|Esperar a|Wait for me.|
-|Look at|Mirar|Look at me.|
-|Look for|Buscar|Look for my keys.|
-|Look after|Cuidar|Look after the baby.|
-|Believe in|Creer en|Believe in yourself.|
-|Think about|Pensar en|Think about it.|
-|Think of|Pensar en|Think of an idea.|
-|Agree with|Estar de acuerdo con|Agree with you.|
-|Apologize for|Disculparse por|Apologize for that.|
-|Apply for|Solicitar|Apply for a job.|
-|Ask for|Pedir|Ask for help.|
-|Belong to|Pertenecer a|Belong to me.|
-|Care about|Importarle algo|Care about you.|
-|Complain about|Quejarse de|Complain about the food.|
-|Concentrate on|Concentrarse en|Concentrate on work.|
-|Deal with|Lidiar con|Deal with problems.|
-|Focus on|Centrarse en|Focus on English.|
-|Laugh at|Reírse de|Laugh at him.|
-|Pay for|Pagar por|Pay for dinner.|
-|Prepare for|Prepararse para|Prepare for the exam.|
-|Suffer from|Sufrir de|Suffer from stress.|
-|Talk about|Hablar sobre|Talk about school.|
-|Talk to|Hablar con|Talk to me.|
-|Talk with|Hablar con|Talk with her.|
-|Worry about|Preocuparse por|Worry about it.|
+| Expresión      | Significado          | Ejemplo corto            |
+| -------------- | -------------------- | ------------------------ |
+| Listen to      | Escuchar             | Listen to music.         |
+| Depend on      | Depender de          | Depend on you.           |
+| Wait for       | Esperar a            | Wait for me.             |
+| Look at        | Mirar                | Look at me.              |
+| Look for       | Buscar               | Look for my keys.        |
+| Look after     | Cuidar               | Look after the baby.     |
+| Believe in     | Creer en             | Believe in yourself.     |
+| Think about    | Pensar en            | Think about it.          |
+| Think of       | Pensar en            | Think of an idea.        |
+| Agree with     | Estar de acuerdo con | Agree with you.          |
+| Apologize for  | Disculparse por      | Apologize for that.      |
+| Apply for      | Solicitar            | Apply for a job.         |
+| Ask for        | Pedir                | Ask for help.            |
+| Belong to      | Pertenecer a         | Belong to me.            |
+| Care about     | Importarle algo      | Care about you.          |
+| Complain about | Quejarse de          | Complain about the food. |
+| Concentrate on | Concentrarse en      | Concentrate on work.     |
+| Deal with      | Lidiar con           | Deal with problems.      |
+| Focus on       | Centrarse en         | Focus on English.        |
+| Laugh at       | Reírse de            | Laugh at him.            |
+| Pay for        | Pagar por            | Pay for dinner.          |
+| Prepare for    | Prepararse para      | Prepare for the exam.    |
+| Suffer from    | Sufrir de            | Suffer from stress.      |
+| Talk about     | Hablar sobre         | Talk about school.       |
+| Talk to        | Hablar con           | Talk to me.              |
+| Talk with      | Hablar con           | Talk with her.           |
+| Worry about    | Preocuparse por      | Worry about it.          |
 
 ### **2. Después de adjetivos (Adjective + Preposition)**
 
@@ -252,20 +253,20 @@ Las preposiciones son palabras que sirven para establecer una relación entre 2 
 
 ### **3. Después de sustantivos (Noun + Preposition)**
 
-|Expresión|Significado|Ejemplo corto|
-|---|---|---|
-|Reason for|Razón de / para|Reason for leaving.|
-|Solution to|Solución a|Solution to the problem.|
-|Answer to|Respuesta a|Answer to the question.|
-|Interest in|Interés en|Interest in science.|
-|Need for|Necesidad de|Need for help.|
-|Relationship with|Relación con|Relationship with him.|
-|Difference between|Diferencia entre|Difference between them.|
-|Advantage of|Ventaja de|Advantage of learning.|
-|Disadvantage of|Desventaja de|Disadvantage of working.|
-|Increase in|Aumento de|Increase in prices.|
-|Decrease in|Disminución de|Decrease in sales.|
-|Invitation to|Invitación a|Invitation to the party.|
-|Experience in|Experiencia en|Experience in programming.|
-|Demand for|Demanda de|Demand for products.|
-|Access to|Acceso a|Access to information.|
+| Expresión          | Significado      | Ejemplo corto              |
+| ------------------ | ---------------- | -------------------------- |
+| Reason for         | Razón de / para  | Reason for leaving.        |
+| Solution to        | Solución a       | Solution to the problem.   |
+| Answer to          | Respuesta a      | Answer to the question.    |
+| Interest in        | Interés en       | Interest in science.       |
+| Need for           | Necesidad de     | Need for help.             |
+| Relationship with  | Relación con     | Relationship with him.     |
+| Difference between | Diferencia entre | Difference between them.   |
+| Advantage of       | Ventaja de       | Advantage of learning.     |
+| Disadvantage of    | Desventaja de    | Disadvantage of working.   |
+| Increase in        | Aumento de       | Increase in prices.        |
+| Decrease in        | Disminución de   | Decrease in sales.         |
+| Invitation to      | Invitación a     | Invitation to the party.   |
+| Experience in      | Experiencia en   | Experience in programming. |
+| Demand for         | Demanda de       | Demand for products.       |
+| Access to          | Acceso a         | Access to information.     |
