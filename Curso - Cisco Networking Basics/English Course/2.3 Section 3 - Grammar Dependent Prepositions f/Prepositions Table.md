@@ -1,8 +1,11 @@
+## ¿What are Prepositions?
 
-hi
-> [!NOTE]- hola asdfasdf
-> asdfasdfasd
-> fasdfasdf
+Las preposiciones son palabras que sirven para establecer una relación entre 2 o más elementos dentro de una oración. Indican aspesctos como **lugar**, **tiempo**, **dirección**, **movimiento**, **causa**, **compañía** o **finalidad**.
+
+> [!NOTE]- English
+> 
+> A preposition is ==a word (or short phrase) that links a noun, pronoun, or noun phrase to the rest of a sentence==—most often to show **time, place, direction, or connection**. [[1](https://www.bbc.co.uk/bitesize/articles/zw38srd), [2](https://academicanswers.waldenu.edu/faq/73187), [3](https://www.youtube.com/watch?v=gazcCqJl84E), [4](https://www.uvic.ca/learningandteaching/cac/assets/docs/Prepositions%20Final.pdf)]
+> 
 
 ## **1. Preposiciones de lugar y posición**
 
