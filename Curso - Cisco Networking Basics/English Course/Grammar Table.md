@@ -42,6 +42,7 @@
 | have                      | to have    | had        | will have          |              |                  |                                                                      |
 | procedure                 |            |            |                    |              |                  | Procedimiento                                                        |
 | guidelines                |            |            |                    |              |                  | pautas                                                               |
+| nouns                     |            |            |                    |              |                  | sustantivos                                                          |
 
 
 as we know -> ya que sabemos
