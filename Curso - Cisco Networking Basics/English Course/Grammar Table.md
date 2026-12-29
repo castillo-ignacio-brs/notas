@@ -12,7 +12,7 @@
 | whose                     |            |            |                    |              |                  | posesion                                                             |
 | renegotiation             |            |            |                    |              |                  | renecociar                                                           |
 | Assessment stage          |            |            |                    |              |                  | fase de evaluación                                                   |
-| regard                    | regarding  |            |                    |              |                  |                                                                      |
+| regard                    | regarding  |            |                    |              |                  | acerca de                                                            |
 | whom                      |            |            |                    |              |                  | a quien, quien, quienes                                              |
 | conceal                   | concealing | conceled   | conceal            |              |                  | hide something or prevent it from being seen                         |
 | disire                    | disiring   |            |                    |              |                  | deseo                                                                |
@@ -48,6 +48,10 @@
 | knowledged                |            |            |                    |              |                  | conomiento                                                           |
 | beyond                    |            |            |                    |              |                  | más allá de                                                          |
 | duties                    |            |            |                    |              |                  | deberes                                                              |
+| all the same              |            |            |                    |              |                  | a pesar de todo                                                      |
+| discourage                |            |            |                    |              |                  | desalentar                                                           |
+| hesitate                  |            |            |                    |              |                  | dudar                                                                |
+
 
 
 as we know -> ya que sabemos
