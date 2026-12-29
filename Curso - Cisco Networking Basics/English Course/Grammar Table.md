@@ -52,7 +52,7 @@
 | discourage                |            |            |                    |              |                  | desalentar                                                           |
 | hesitate                  |            |            |                    |              |                  | dudar                                                                |
 | colleague                 |            |            |                    |              |                  | colega                                                               |
-|                           |            |            |                    |              |                  |                                                                      |
+| yet                       |            |            |                    |              |                  | todavía                                                              |
 
 
 
