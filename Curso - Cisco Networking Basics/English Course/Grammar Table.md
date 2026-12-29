@@ -53,6 +53,7 @@
 | hesitate                  |            |            |                    |              |                  | dudar                                                                |
 | colleague                 |            |            |                    |              |                  | colega                                                               |
 | yet                       |            |            |                    |              |                  | todavía                                                              |
+| unanswered                |            |            |                    |              |                  | sin respuesta                                                        |
 
 
 
