@@ -46,6 +46,8 @@
 | relyu                     |            |            |                    |              |                  | confiar / depende                                                    |
 | acknowledged              |            |            |                    |              |                  | reconocido                                                           |
 | knowledged                |            |            |                    |              |                  | conomiento                                                           |
+| beyond                    |            |            |                    |              |                  | más allá de                                                          |
+| duties                    |            |            |                    |              |                  | deberes                                                              |
 
 
 as we know -> ya que sabemos
