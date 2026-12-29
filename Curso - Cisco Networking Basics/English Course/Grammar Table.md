@@ -51,6 +51,8 @@
 | all the same              |            |            |                    |              |                  | a pesar de todo                                                      |
 | discourage                |            |            |                    |              |                  | desalentar                                                           |
 | hesitate                  |            |            |                    |              |                  | dudar                                                                |
+| colleague                 |            |            |                    |              |                  | colega                                                               |
+|                           |            |            |                    |              |                  |                                                                      |
 
 
 
