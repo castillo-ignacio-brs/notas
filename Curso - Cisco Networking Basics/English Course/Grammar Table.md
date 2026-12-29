@@ -54,6 +54,8 @@
 | colleague                 |            |            |                    |              |                  | colega                                                               |
 | yet                       |            |            |                    |              |                  | todavía                                                              |
 | unanswered                |            |            |                    |              |                  | sin respuesta                                                        |
+| chart                     |            |            |                    |              |                  | cuadro, organization chart -> organigrama                            |
+| Regards                   |            |            |                    |              |                  | Saludos                                                              |
 
 
 
