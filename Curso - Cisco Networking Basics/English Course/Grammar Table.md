@@ -56,6 +56,7 @@
 | unanswered                |            |            |                    |              |                  | sin respuesta                                                        |
 | chart                     |            |            |                    |              |                  | cuadro, organization chart -> organigrama                            |
 | Regards                   |            |            |                    |              |                  | Saludos                                                              |
+| although                  |            |            |                    |              |                  | a pesar de                                                           |
 
 
 
