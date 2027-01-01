@@ -63,6 +63,7 @@
 | downside                  |            |            |                    |              |                  | desventaja                                                           |
 | advantage                 |            |            |                    |              |                  | ventaja                                                              |
 | nor  / neither            |            |            |                    |              |                  | ni                                                                   |
+| ought / should            |            |            |                    |              |                  | debería                                                              |
 
 
 
