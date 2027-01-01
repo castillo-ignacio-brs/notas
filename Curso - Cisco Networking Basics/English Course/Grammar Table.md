@@ -65,6 +65,7 @@
 | nor  / neither            |            |            |                    |              |                  | ni                                                                   |
 | ought / should            |            |            |                    |              |                  | debería                                                              |
 | resort                    |            |            |                    |              |                  | recurrir                                                             |
+| no sooner                 |            |            |                    |              |                  |  tan pronto como                                                     |
 
 
 
