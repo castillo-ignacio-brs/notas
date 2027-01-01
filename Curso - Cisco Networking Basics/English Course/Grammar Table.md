@@ -58,6 +58,7 @@
 | Regards                   |            |            |                    |              |                  | Saludos                                                              |
 | although                  |            |            |                    |              |                  | a pesar de                                                           |
 | lengthen                  |            |            |                    |              |                  | alagar                                                               |
+| tamper                    |            |            |                    |              |                  | manosear / manipular                                                 |
 
 
 
