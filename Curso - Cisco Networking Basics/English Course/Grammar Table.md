@@ -59,6 +59,10 @@
 | although                  |            |            |                    |              |                  | a pesar de                                                           |
 | lengthen                  |            |            |                    |              |                  | alagar                                                               |
 | tamper                    |            |            |                    |              |                  | manosear / manipular                                                 |
+| misuse                    |            |            |                    |              |                  | mal uso                                                              |
+| downside                  |            |            |                    |              |                  | desventaja                                                           |
+| advantage                 |            |            |                    |              |                  | ventaja                                                              |
+| nor  / neither            |            |            |                    |              |                  | ni                                                                   |
 
 
 
